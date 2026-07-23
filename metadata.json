@@ -1,0 +1,6 @@
+{
+  "name": "AXIONIK Store Installation Guide",
+  "description": "Complete AXIONIK Store Installation Manual and Staff Training Kit for Shoppers Stop captive portal WiFi ordering system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
